@@ -1,0 +1,130 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.360
+The purpose of my program is to have a penguin decide if
+
+2
+00:00:03.360 --> 00:00:06.720
+it will go swimming in the ocean or build a sand castle.
+
+3
+00:00:07.130 --> 00:00:10.141
+When the green flag is clicked, the reset block resets
+
+4
+00:00:10.141 --> 00:00:10.810
+the program.
+
+5
+00:00:11.500 --> 00:00:15.085
+Then the set block picks a random age from five to ten.
+
+6
+00:00:15.085 --> 00:00:16.780
+This time the age is nine.
+
+7
+00:00:17.430 --> 00:00:22.084
+Next the ask block asks if I know how to swim, and I
+
+8
+00:00:22.084 --> 00:00:22.710
+type Y.
+
+9
+00:00:23.930 --> 00:00:27.120
+My code works by using nested if elses in this part to
+
+10
+00:00:27.120 --> 00:00:30.250
+pick what the penguin does. When I say I can swim and
+
+11
+00:00:30.250 --> 00:00:33.558
+the age is nine, the penguin goes swimming in the ocean.
+
+12
+00:00:33.558 --> 00:00:36.806
+This is because the block here that checks if my answer
+
+13
+00:00:36.806 --> 00:00:40.055
+is Y becomes true. Then the block inside it that checks
+
+14
+00:00:40.055 --> 00:00:42.890
+if the age is more than seven also becomes true.
+
+15
+00:00:43.600 --> 00:00:47.240
+Now I run it again. This time the age is six, and I type
+
+16
+00:00:47.240 --> 00:00:47.760
+Y again.
+
+17
+00:00:48.730 --> 00:00:51.592
+When the age is six, the penguin says it's not old
+
+18
+00:00:51.592 --> 00:00:54.683
+enough to swim in the ocean by itself. This is because
+
+19
+00:00:54.683 --> 00:00:57.659
+the block here that checks if my answer is Y becomes
+
+20
+00:00:57.659 --> 00:01:00.807
+true. But the block inside it that checks if the age is
+
+21
+00:01:00.807 --> 00:01:02.410
+more than seven stays false.
+
+22
+00:01:03.130 --> 00:01:06.170
+Last, I run it one more time and type N.
+
+23
+00:01:07.570 --> 00:01:10.727
+When I say I can't swim, the penguin builds a sand
+
+24
+00:01:10.727 --> 00:01:14.262
+castle. This is because the block here that checks if my
+
+25
+00:01:14.262 --> 00:01:17.797
+answer is Y stays false. So the program never checks the
+
+26
+00:01:17.797 --> 00:01:18.050
+age.
+
+27
+00:01:18.900 --> 00:01:21.880
+If I were to change this if like this, for example
+
+28
+00:01:21.880 --> 00:01:24.919
+changing the seven to a four, the program would run
+
+29
+00:01:24.919 --> 00:01:28.197
+differently. The age is always between five and ten, so
+
+30
+00:01:28.197 --> 00:01:31.296
+it would always be more than four. That means when I
+
+31
+00:01:31.296 --> 00:01:34.395
+type Y, the penguin would always go swimming. So the
+
+32
+00:01:34.395 --> 00:01:36.660
+number in the if block really matters.
+
