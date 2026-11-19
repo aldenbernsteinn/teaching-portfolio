@@ -1,0 +1,158 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.589
+The purpose of my program is to help Alonzo find buried
+
+2
+00:00:03.589 --> 00:00:04.960
+treasure in the sand.
+
+3
+00:00:05.330 --> 00:00:08.668
+When the green flag is clicked, the reset block resets
+
+4
+00:00:08.668 --> 00:00:09.410
+the program.
+
+5
+00:00:10.100 --> 00:00:12.980
+Then Alonzo says, help me find the buried treasure.
+
+6
+00:00:13.730 --> 00:00:17.657
+Next he says to click and drag my mouse in the sand. He
+
+7
+00:00:17.657 --> 00:00:20.370
+also says I'm close if I hear a sound.
+
+8
+00:00:20.770 --> 00:00:24.041
+Then the set block picks a random x for the treasure. It
+
+9
+00:00:24.041 --> 00:00:27.254
+can be anywhere from negative one hundred eighty to one
+
+10
+00:00:27.254 --> 00:00:28.130
+hundred eighty.
+
+11
+00:00:28.600 --> 00:00:32.150
+The next set block picks a random y for the treasure. It
+
+12
+00:00:32.150 --> 00:00:35.320
+can be anywhere from negative one hundred to zero.
+
+13
+00:00:35.930 --> 00:00:38.677
+My code works by using compound conditionals in this
+
+14
+00:00:38.677 --> 00:00:41.424
+part to check how close my mouse is to the treasure.
+
+15
+00:00:41.424 --> 00:00:44.066
+When I drag my mouse far from the treasure, Alonzo
+
+16
+00:00:44.066 --> 00:00:46.972
+thinks nothing is there. This is because the block here
+
+17
+00:00:46.972 --> 00:00:49.613
+that checks if my mouse is in the big square stays
+
+18
+00:00:49.613 --> 00:00:49.930
+false.
+
+19
+00:00:50.800 --> 00:00:54.138
+When I drag my mouse closer, the program plays a sound.
+
+20
+00:00:54.138 --> 00:00:57.416
+This is because the block here that checks if my mouse
+
+21
+00:00:57.416 --> 00:01:00.633
+is in the big square becomes true. Because of the and
+
+22
+00:01:00.633 --> 00:01:03.546
+blocks, my mouse x has to be within sixty of the
+
+23
+00:01:03.546 --> 00:01:06.824
+treasure's x. And my mouse y has to be within sixty of
+
+24
+00:01:06.824 --> 00:01:10.223
+the treasure's y. But the block inside it that checks if
+
+25
+00:01:10.223 --> 00:01:13.500
+my mouse is in the small square stays false. So Alonzo
+
+26
+00:01:13.500 --> 00:01:15.200
+doesn't say he found it yet.
+
+27
+00:01:16.300 --> 00:01:19.589
+When my mouse gets right on the treasure, Alonzo says he
+
+28
+00:01:19.589 --> 00:01:22.585
+found it and where it is. This is because the block
+
+29
+00:01:22.585 --> 00:01:25.874
+inside it that checks if my mouse is in the small square
+
+30
+00:01:25.874 --> 00:01:28.810
+also becomes true. It's the same check, but within
+
+31
+00:01:28.810 --> 00:01:30.220
+twenty instead of sixty.
+
+32
+00:01:31.070 --> 00:01:33.832
+If I were to change this condition like this, for
+
+33
+00:01:33.832 --> 00:01:36.708
+example changing this and block to an or block, the
+
+34
+00:01:36.708 --> 00:01:39.639
+program would run differently. This is the and block
+
+35
+00:01:39.639 --> 00:01:42.515
+that joins the x check and the y check in the small
+
+36
+00:01:42.515 --> 00:01:45.559
+square. With an or block, my mouse would only need the
+
+37
+00:01:45.559 --> 00:01:48.434
+right x or the right y, not both. That means Alonzo
+
+38
+00:01:48.434 --> 00:01:51.422
+would say he found it even when my mouse isn't on the
+
+39
+00:01:51.422 --> 00:01:53.790
+treasure. So the and block really matters.
+
