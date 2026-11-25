@@ -1,0 +1,262 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.976
+The purpose of my program is to paint a sunny day with a
+
+2
+00:00:03.976 --> 00:00:05.680
+sun, grass and a flower.
+
+3
+00:00:06.070 --> 00:00:09.374
+My code works by using a block I created in this part to
+
+4
+00:00:09.374 --> 00:00:12.679
+paint the whole picture. When the green flag is clicked,
+
+5
+00:00:12.679 --> 00:00:14.390
+the paint picture block runs.
+
+6
+00:00:14.800 --> 00:00:18.400
+Inside it are four more blocks I made. Each one paints
+
+7
+00:00:18.400 --> 00:00:20.000
+one part of the picture.
+
+8
+00:00:20.400 --> 00:00:23.488
+The fill sky block starts with the pen color block,
+
+9
+00:00:23.488 --> 00:00:24.880
+which picks light blue.
+
+10
+00:00:25.300 --> 00:00:28.420
+Then the pen down block gets the pen ready to draw.
+
+11
+00:00:28.870 --> 00:00:32.160
+The fill block fills the whole stage with light blue for
+
+12
+00:00:32.160 --> 00:00:32.630
+the sky.
+
+13
+00:00:33.000 --> 00:00:36.445
+The draw sun block starts with the pen up block, so it
+
+14
+00:00:36.445 --> 00:00:38.040
+can move without drawing.
+
+15
+00:00:38.470 --> 00:00:41.270
+The pen color block makes the pen yellow.
+
+16
+00:00:41.670 --> 00:00:45.216
+The pen size block makes it sixty wide, so the line is
+
+17
+00:00:45.216 --> 00:00:46.070
+really thick.
+
+18
+00:00:46.500 --> 00:00:49.981
+The go to block moves it up to the top right, where the
+
+19
+00:00:49.981 --> 00:00:50.740
+sun will be.
+
+20
+00:00:51.170 --> 00:00:54.130
+The point in direction block makes it face left.
+
+21
+00:00:54.500 --> 00:00:56.740
+The pen down block gets it ready to draw.
+
+22
+00:00:57.170 --> 00:01:00.256
+Inside the repeat block, it moves eight steps and turns
+
+23
+00:01:00.256 --> 00:01:03.229
+fifteen degrees. It does that twenty five times. That
+
+24
+00:01:03.229 --> 00:01:05.810
+draws a circle, and the thick pen fills it in.
+
+25
+00:01:07.100 --> 00:01:09.500
+Then the pen up block lifts the pen again.
+
+26
+00:01:09.900 --> 00:01:14.195
+Next, the draw sun ray block draws the first ray, using
+
+27
+00:01:14.195 --> 00:01:16.460
+the x, y and angle I gave it.
+
+28
+00:01:16.870 --> 00:01:20.696
+Inside it, the pen size block makes the pen five wide,
+
+29
+00:01:20.696 --> 00:01:21.830
+for a thin line.
+
+30
+00:01:22.230 --> 00:01:25.811
+The pen up block and the go to block move it to that x
+
+31
+00:01:25.811 --> 00:01:27.270
+and y without drawing.
+
+32
+00:01:27.730 --> 00:01:29.970
+The pen down block gets it ready to draw.
+
+33
+00:01:30.400 --> 00:01:33.440
+The point in direction block turns it to that angle.
+
+34
+00:01:33.870 --> 00:01:37.215
+The move block draws a line fifty steps long, which is
+
+35
+00:01:37.215 --> 00:01:37.710
+one ray.
+
+36
+00:01:38.170 --> 00:01:42.026
+The other four draw sun ray blocks draw the rest of the
+
+37
+00:01:42.026 --> 00:01:44.970
+rays. Each one has its own x, y and angle.
+
+38
+00:01:45.370 --> 00:01:49.331
+The draw grass block sets up the pen the same way as the
+
+39
+00:01:49.331 --> 00:01:52.090
+sun. This time it's green and ten wide.
+
+40
+00:01:52.500 --> 00:01:55.875
+The go to block and the point in direction block start
+
+41
+00:01:55.875 --> 00:01:58.500
+it in the bottom left corner, facing down.
+
+42
+00:01:58.900 --> 00:02:01.620
+Then the pen down block gets it ready to draw.
+
+43
+00:02:02.030 --> 00:02:05.144
+Inside the repeat block, it moves thirty steps, then
+
+44
+00:02:05.144 --> 00:02:08.258
+changes x by ten and y by thirty. It does that fifty
+
+45
+00:02:08.258 --> 00:02:11.611
+times. That draws a zig zag across the bottom that looks
+
+46
+00:02:11.611 --> 00:02:12.270
+like grass.
+
+47
+00:02:12.870 --> 00:02:16.634
+The draw flower block sets up the pen the same way too.
+
+48
+00:02:16.634 --> 00:02:19.030
+This time it's pink and eight wide.
+
+49
+00:02:19.470 --> 00:02:22.543
+The go to block uses the x and y I gave the draw flower
+
+50
+00:02:22.543 --> 00:02:25.504
+block. That's negative one hundred fifty and negative
+
+51
+00:02:25.504 --> 00:02:26.510
+one hundred forty.
+
+52
+00:02:26.900 --> 00:02:30.081
+The point in direction block makes it face up, and the
+
+53
+00:02:30.081 --> 00:02:32.260
+pen down block gets it ready to draw.
+
+54
+00:02:32.670 --> 00:02:35.890
+Inside the repeat block, it moves six steps and turns
+
+55
+00:02:35.890 --> 00:02:38.988
+sixty degrees. It does that six times. That draws a
+
+56
+00:02:38.988 --> 00:02:40.750
+small hexagon for the flower.
+
+57
+00:02:41.600 --> 00:02:44.904
+When I press the space key, the clear block erases the
+
+58
+00:02:44.904 --> 00:02:45.760
+whole picture.
+
+59
+00:02:46.200 --> 00:02:49.240
+When I click the green flag again, the paint picture
+
+60
+00:02:49.240 --> 00:02:50.760
+block paints it all again.
+
+61
+00:02:51.630 --> 00:02:54.617
+Making my own blocks made my life easier because I could
+
+62
+00:02:54.617 --> 00:02:57.603
+work on one part of the picture at a time. For the rays,
+
+63
+00:02:57.603 --> 00:03:00.590
+I only wrote the draw sun ray block once. Then I used it
+
+64
+00:03:00.590 --> 00:03:03.417
+five times with different numbers. That's why my main
+
+65
+00:03:03.417 --> 00:03:06.350
+script only needs one block to paint the whole picture.
+
