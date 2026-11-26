@@ -1,0 +1,206 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.252
+The purpose of my program is to show all the countries
+
+2
+00:00:03.252 --> 00:00:05.600
+that start with whatever letter I pick.
+
+3
+00:00:06.030 --> 00:00:09.340
+So when I click the green flag, the reset block resets
+
+4
+00:00:09.340 --> 00:00:12.465
+the program. It also puts every country into a list
+
+5
+00:00:12.465 --> 00:00:13.630
+called my database.
+
+6
+00:00:14.030 --> 00:00:16.718
+Then the say block tells me it's going to show all the
+
+7
+00:00:16.718 --> 00:00:18.510
+countries that start with my letter.
+
+8
+00:00:19.170 --> 00:00:22.490
+Next the ask block asks me for a letter, and I type Z.
+
+9
+00:00:22.490 --> 00:00:25.871
+Since Z is just one letter, the program goes ahead with
+
+10
+00:00:25.871 --> 00:00:29.191
+the search. This is because the block here that checks
+
+11
+00:00:29.191 --> 00:00:31.650
+if my answer is one letter becomes true.
+
+12
+00:00:32.100 --> 00:00:35.326
+The set block saves my answer in the letter variable, so
+
+13
+00:00:35.326 --> 00:00:37.860
+the program remembers which letter I picked.
+
+14
+00:00:38.270 --> 00:00:41.397
+My code works by using a list I created in this part to
+
+15
+00:00:41.397 --> 00:00:44.410
+keep track of the countries that match. The set block
+
+16
+00:00:44.410 --> 00:00:47.310
+starts my list out empty, so it's ready to fill up.
+
+17
+00:00:47.770 --> 00:00:50.970
+Then the say block tells me to wait while it searches.
+
+18
+00:00:51.400 --> 00:00:55.208
+Next the for each block goes through every country in my
+
+19
+00:00:55.208 --> 00:00:56.840
+database, one at a time.
+
+20
+00:00:58.830 --> 00:01:02.139
+For each one, the if block checks if the country starts
+
+21
+00:01:02.139 --> 00:01:05.327
+with my letter. When it does, the add block puts that
+
+22
+00:01:05.327 --> 00:01:06.590
+country into my list.
+
+23
+00:01:07.070 --> 00:01:10.212
+Only Zambia and Zimbabwe start with Z, so my list ends
+
+24
+00:01:10.212 --> 00:01:13.412
+up with two countries. Now the say block says there are
+
+25
+00:01:13.412 --> 00:01:16.612
+countries for my letter. This is because the block here
+
+26
+00:01:16.612 --> 00:01:19.521
+that checks if the length of my list is zero stays
+
+27
+00:01:19.521 --> 00:01:19.870
+false.
+
+28
+00:01:20.300 --> 00:01:23.755
+Then the last for each block goes through my list and
+
+29
+00:01:23.755 --> 00:01:27.340
+says each country for one second. First it says Zambia.
+
+30
+00:01:27.800 --> 00:01:31.236
+After that it says Zimbabwe, and that's the end of my
+
+31
+00:01:31.236 --> 00:01:31.560
+list.
+
+32
+00:01:32.500 --> 00:01:35.686
+Now I'll run it again, and this time I'll type the
+
+33
+00:01:35.686 --> 00:01:36.260
+letter X.
+
+34
+00:01:38.000 --> 00:01:41.047
+No country starts with X, so my list stays empty. The
+
+35
+00:01:41.047 --> 00:01:43.921
+say block tells me there are no countries for that
+
+36
+00:01:43.921 --> 00:01:46.968
+letter. This is because the block here that checks if
+
+37
+00:01:46.968 --> 00:01:49.440
+the length of my list is zero becomes true.
+
+38
+00:01:49.870 --> 00:01:53.206
+Then the stop block ends the script right there, so it
+
+39
+00:01:53.206 --> 00:01:56.110
+never gets to the part that says the countries.
+
+40
+00:01:57.070 --> 00:01:59.826
+For the last run, I type the number five instead of a
+
+41
+00:01:59.826 --> 00:02:00.190
+letter.
+
+42
+00:02:00.870 --> 00:02:03.774
+Since five isn't a letter, the program says sorry,
+
+43
+00:02:03.774 --> 00:02:06.678
+invalid input. This is because the block here that
+
+44
+00:02:06.678 --> 00:02:09.350
+checks if my answer is one letter stays false.
+
+45
+00:02:10.030 --> 00:02:12.731
+If I didn't use a list, I would have to change my
+
+46
+00:02:12.731 --> 00:02:15.432
+program like this. First, I would need a separate
+
+47
+00:02:15.432 --> 00:02:18.078
+variable for each of the two hundred forty three
+
+48
+00:02:18.078 --> 00:02:21.055
+countries. Then, I would also need a separate if block
+
+49
+00:02:21.055 --> 00:02:24.087
+to check the first letter of each one. But with a list,
+
+50
+00:02:24.087 --> 00:02:27.064
+one for each block checks every country for me. And my
+
+51
+00:02:27.064 --> 00:02:29.710
+second list keeps just the countries that match.
+
